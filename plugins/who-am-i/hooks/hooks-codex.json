@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/start-all.sh\"",
+            "timeout": 20,
+            "additionalContextLimit": 16000
+          }
+        ]
+      }
+    ]
+  }
+}

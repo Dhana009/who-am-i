@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "sh ./hooks/cursor-start.sh",
+        "timeout": 20
+      }
+    ]
+  }
+}

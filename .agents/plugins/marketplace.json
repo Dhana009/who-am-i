@@ -1,0 +1,20 @@
+{
+  "name": "who-am-i",
+  "interface": {
+    "displayName": "Who Am I · నేనెవరు"
+  },
+  "plugins": [
+    {
+      "name": "who-am-i",
+      "source": {
+        "source": "local",
+        "path": "./plugins/who-am-i"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

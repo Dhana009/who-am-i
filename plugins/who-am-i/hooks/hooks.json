@@ -1,0 +1,47 @@
+{
+  "description": "Loads the constitution and the front door at the start of a session, and says where the journey book is, so that every message is sent to the right skill",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "awk '/^## Respect for the rishis/{exit} 1' \"${CLAUDE_PLUGIN_ROOT}/CONSTITUTION.md\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "awk '/^## Who it serves/{exit} /^## Respect for the rishis/{p=1} p' \"${CLAUDE_PLUGIN_ROOT}/CONSTITUTION.md\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "awk '/^## How every answer is/{exit} /^## Who it serves/{p=1} p' \"${CLAUDE_PLUGIN_ROOT}/CONSTITUTION.md\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "awk '/^<!-- Structure/{exit} /^## How every answer is/{p=1} p' \"${CLAUDE_PLUGIN_ROOT}/CONSTITUTION.md\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "echo \"Front door of the who-am-i plugin, part 1 of 2. Its files are in ${CLAUDE_PLUGIN_ROOT}/skills/front-door. The constitution stands whole in this same start, so step 2 is done.\"; awk '/^## Who came/{exit} n>1; /^---$/{n++}' \"${CLAUDE_PLUGIN_ROOT}/skills/front-door/SKILL.md\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "echo \"Front door of the who-am-i plugin, part 2 of 2.\"; awk '/^## Who came/{p=1} p' \"${CLAUDE_PLUGIN_ROOT}/skills/front-door/SKILL.md\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/journey.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

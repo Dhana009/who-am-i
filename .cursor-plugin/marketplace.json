@@ -1,0 +1,13 @@
+{
+  "name": "who-am-i",
+  "owner": {
+    "name": "Dhana009"
+  },
+  "plugins": [
+    {
+      "name": "who-am-i",
+      "source": "plugins/who-am-i",
+      "description": "Answers questions on the Gita, the Vedas, Upanishads, puranas and stotras from their sources, with the place beside each; gives relief first to someone in pain; teaches the way to \"who am I?\" one step at a time; and gently sets right one who knows it and slipped. An AI: it can make mistakes, is not an official word of any tradition, and is used at your own risk. Check what matters in the text itself or with one who knows."
+    }
+  ]
+}
