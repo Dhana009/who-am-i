@@ -396,7 +396,7 @@
 ## Panchadasi (పంచదశి)
 
 ### Y025 పంచదశి 1.7, తత్త్వవివేకం
-- **Place:** పంచదశి 1.7, తత్త్వవివేకం (Panchadasi)
+- **Place:** పంచదశి 1.7, తత్త్వవివేకం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** is there anything in me that does not change; does awareness end; what stays the same through all my days
 - **Words:**  
   మాసాబ్దాయుగకల్పేషు గతాగమ్యేష్వనేకధా ।  
@@ -408,7 +408,7 @@
 - **Careful:** ఆలోచనలు, జ్ఞాపకాలు మారవని కాదు; వాటిని తెలుసుకునే ఎరుక గురించి. "మాసాబ్దాయుగ" అని ఈ పేజీలో ఉన్నట్టే ఇచ్చాను; అచ్చు తప్పు కావచ్చు.
 
 ### Y026 పంచదశి 4.33 నుంచి 4.34, ద్వైతవివేకం
-- **Place:** పంచదశి 4.33 నుంచి 4.34, ద్వైతవివేకం (Panchadasi)
+- **Place:** పంచదశి 4.33 నుంచి 4.34, ద్వైతవివేకం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** why do I suffer from things that did not happen; is my pain from the event or from my mind; what binds me
 - **Words:**  
   దూరదేశం గతే పుత్రే జీవత్యేవాత్ర తత్పితా ।  
@@ -421,7 +421,7 @@
 - **Careful:** కొన్ని ముద్రణల్లో సంఖ్య కొంచెం మారవచ్చు. నిజమైన దుఃఖంలో ఉన్నవాళ్ళకి "అంతా నీ మనసే" అని కొట్టిపారేయడానికి వాడొద్దు. ఇంకో పుస్తకంలో నంబర్ 34, 35.
 
 ### Y027 పంచదశి 7.27, తృప్తిదీపం
-- **Place:** పంచదశి 7.27, తృప్తిదీపం (Panchadasi)
+- **Place:** పంచదశి 7.27, తృప్తిదీపం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** I am searching for something I already am; the story of the tenth man; what is the difference between hearing and knowing directly
 - **Words:**  
   త్వమేవ దశమోఽసీతి గణయిత్వా ప్రదర్శితః ।  
@@ -433,7 +433,7 @@
 - **Careful:** కథ 7.22 నుంచి 7.27 వరకు. 7.26లో "పదోవాడు ఉన్నాడు" అని వినడం పరోక్ష జ్ఞానం, 7.27లో తెలుసుకోవడం నేరుగా.
 
 ### Y028 పంచదశి 7.155, తృప్తిదీపం
-- **Place:** పంచదశి 7.155, తృప్తిదీపం (Panchadasi)
+- **Place:** పంచదశి 7.155, తృప్తిదీపం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** why do good people suffer; could they not avoid it; can what must come be stopped
 - **Words:**  
   అవశ్యం భావిభావానాం ప్రతీకారో భవేద్యది ।  
@@ -445,7 +445,7 @@
 - **Careful:** సంఖ్య కొన్ని ముద్రణల్లో ఒకటి మారవచ్చు. ప్రారబ్ధం గురించి చెప్పిన చోటు; ప్రయత్నం మానేయడానికి, బాధపడేవాళ్ళని నిందించడానికి వాడొద్దు. ఇంకో పుస్తకంలో నంబర్ 156.
 
 ### Y029 పంచదశి 7.167, తృప్తిదీపం
-- **Place:** పంచదశి 7.167, తృప్తిదీపం (Panchadasi)
+- **Place:** పంచదశి 7.167, తృప్తిదీపం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** I worry all the time about what will happen; how to stop fearing the future; what if I lose what I have
 - **Words:** యదభావి న తద్భావి భావి చేన్న తదన్యథా
 - **Meaning:** జరగనిది జరగదు, జరగాల్సింది ఇంకోలా జరగదు. ఈ ఎరుక చింత అనే విషాన్ని, భ్రమని తీసేస్తుంది.
@@ -455,7 +455,7 @@
 - **Careful:** రెండో సగంలో పేజీ అచ్చులో ఒక అక్షరం అనుమానంగా ఉంది, అందుకే మొదటి సగమే ఇచ్చాను. చింతకి మందు ఇది; పని మానేయమని కాదు. 7.166లో ఉన్న "ఈ సుఖం పోకూడదు" అనే చింతకి జవాబు. ఇంకో పుస్తకంలో నంబర్ 168.
 
 ### Y030 పంచదశి 10.11, నాటకదీపం
-- **Place:** పంచదశి 10.11, నాటకదీపం (Panchadasi)
+- **Place:** పంచదశి 10.11, నాటకదీపం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** what is the witness; who sees my thoughts; what remains when the mind is quiet
 - **Words:**  
   నృత్యశాలాస్థితో దీపః ప్రభుం సభ్యాంశ్చ నర్తకీమ్ ।  
@@ -467,7 +467,7 @@
 - **Careful:** పోలిక అర్థం 10.12, 10.14లో ఉంది.
 
 ### Y031 పంచదశి 10.14, నాటకదీపం
-- **Place:** పంచదశి 10.14, నాటకదీపం (Panchadasi)
+- **Place:** పంచదశి 10.14, నాటకదీపం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** am I my mind or the one who watches it; what is ego in this play; which part of me is steady
 - **Words:**  
   అహఙ్కారః ప్రభుః సభ్యా విషయా నర్తకీ మతిః ।  

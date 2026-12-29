@@ -639,7 +639,7 @@
 - **Careful:** శ్లోక సంఖ్య పుస్తకాన్ని బట్టి ఒకటి మారుతుంది (hindupad లో 24). తల్లిదండ్రులని కాదనమని కాదు, "నేను" ఎవరో వెతకమని. ఇంకో పుస్తకంలో నంబర్ 24.
 
 ### Y030 పంచదశి 10.11, నాటకదీపం
-- **Place:** పంచదశి 10.11, నాటకదీపం (Panchadasi)
+- **Place:** పంచదశి 10.11, నాటకదీపం, విద్యారణ్య స్వామి (Panchadasi, by Vidyaranya Swami)
 - **Question:** what is the witness; who sees my thoughts; what remains when the mind is quiet
 - **Words:**  
   నృత్యశాలాస్థితో దీపః ప్రభుం సభ్యాంశ్చ నర్తకీమ్ ।  

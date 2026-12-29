@@ -85,6 +85,28 @@ All of it stands on one [constitution](plugins/who-am-i/CONSTITUTION.md), read b
 
 ## Install
 
+### ChatGPT (no commands, the free plan is enough)
+
+1. On a computer, download **[who-am-i-chatgpt.zip](https://github.com/Dhana009/who-am-i/releases/latest/download/who-am-i-chatgpt.zip)** (about 5 MB). Do not unzip it.
+2. In ChatGPT open **Plugins › Add › Upload plugin archive**, choose the file, and press **Add plugin**. It takes about a minute.
+3. Press **Connect**, then **Try in chat**.
+4. Later, type `@` in a chat, choose **Who Am I**, and ask.
+
+We asked it about 24 questions on a free account on 29 December 2026, on a computer. We have not tried it on a phone.
+
+### Gemini (a trial, with only some of the texts)
+
+1. On a computer, download **[who-am-i-gemini.zip](https://github.com/Dhana009/who-am-i/releases/latest/download/who-am-i-gemini.zip)** (about 1 MB). Do not unzip it.
+2. At [gemini.google.com](https://gemini.google.com) open **Customize › Skills › Create › Upload** and choose the file.
+3. When its page opens, press **Create**.
+4. In a chat, type `@who-am-i` and ask. An answer takes a minute or more.
+
+Gemini takes only a small file. So this one has the whole Gita and eight Upanishads whole, and only a part of the rest. In our last try, 6 of 8 answers were good. One came from Gemini's own memory and not from our texts, and one never came. If no place is shown beside a verse, do not rely on that answer. We tried it on one Google One account, not on a free one.
+
+**A newer version** does not come by itself to ChatGPT or Gemini. Download the new file. In ChatGPT open the plugin, then **⋯ › Edit › Advanced › ⋯ › Upload new version**. In Gemini delete the old skill and create it again; its "Replace skill" did not work for us.
+
+### Claude Code, Codex, Cursor
+
 **Claude Code**
 
 ```text
@@ -211,6 +233,28 @@ If a text, a site or a discourse here is yours and you want it credited in anoth
 </details>
 
 ## ఇలా పెట్టుకోండి
+
+### ChatGPT (commands ఏమీ అక్కర్లేదు, free plan చాలు)
+
+1. Computer లో **[who-am-i-chatgpt.zip](https://github.com/Dhana009/who-am-i/releases/latest/download/who-am-i-chatgpt.zip)** download చేయండి (సుమారు 5 MB). Unzip చేయొద్దు.
+2. ChatGPT లో **Plugins › Add › Upload plugin archive** తెరిచి, ఆ file ఎంచుకుని, **Add plugin** నొక్కండి. ఒక నిమిషం పడుతుంది.
+3. **Connect** నొక్కండి, తర్వాత **Try in chat**.
+4. ఆ తర్వాత ఎప్పుడైనా chat లో `@` టైప్ చేసి, **Who Am I** ఎంచుకుని అడగండి.
+
+29 డిసెంబర్ 2026 న free account లో, computer మీద సుమారు 24 ప్రశ్నలు అడిగి చూశాం. Phone లో ఇంకా చూడలేదు.
+
+### Gemini (ఇది trial, కొన్ని గ్రంథాలే ఉన్నాయి)
+
+1. Computer లో **[who-am-i-gemini.zip](https://github.com/Dhana009/who-am-i/releases/latest/download/who-am-i-gemini.zip)** download చేయండి (సుమారు 1 MB). Unzip చేయొద్దు.
+2. [gemini.google.com](https://gemini.google.com) లో **Customize › Skills › Create › Upload** తెరిచి, ఆ file ఎంచుకోండి.
+3. దాని page తెరుచుకున్నాక **Create** నొక్కండి.
+4. Chat లో `@who-am-i` అని టైప్ చేసి అడగండి. జవాబుకి ఒక నిమిషం, ఒక్కోసారి ఇంకా ఎక్కువ పడుతుంది.
+
+Gemini చిన్న file మాత్రమే తీసుకుంటుంది. అందుకే ఇందులో గీత మొత్తం, ఎనిమిది ఉపనిషత్తులు మొత్తం ఉన్నాయి; మిగతావాటిలో కొంత భాగమే ఉంది. చివరిగా 8 ప్రశ్నలు అడిగితే 6 జవాబులు బాగున్నాయి. ఒకటి మన గ్రంథాల నుంచి కాకుండా Gemini సొంతంగా చెప్పింది, ఒకటి అసలు రాలేదు. శ్లోకం పక్కన అది ఎక్కడిదో లేకపోతే ఆ జవాబుని నమ్మొద్దు. మేము చూసింది ఒక Google One account లో; free account లో చూడలేదు.
+
+**కొత్త version** ChatGPT కి, Gemini కి తనంతట రాదు. కొత్త file download చేసుకోండి. ChatGPT లో ప్లగిన్ తెరిచి **⋯ › Edit › Advanced › ⋯ › Upload new version** నొక్కండి. Gemini లో పాత skill ని delete చేసి, మళ్ళీ create చేయండి; అక్కడి "Replace skill" మాకు పని చేయలేదు.
+
+### Claude Code, Codex, Cursor
 
 **Claude Code**
 

@@ -1,4 +1,20 @@
-# Claude Code, Codex and Cursor
+# The other apps
+
+## ChatGPT and Gemini
+
+Both get a ZIP, from the [latest release](https://github.com/Dhana009/who-am-i/releases/latest). The steps are in the [README](../README.md#install). In both, the five skills stand as parts of one skill; the constitution and the texts are word for word the same. Neither has a start hook, so the skill itself asks the app to read the constitution first.
+
+| | ChatGPT | Gemini |
+|---|---|---|
+| Tried by us | about 24 questions, free account, on a computer (29 December 2026) | about 20 while making it; 8 with the last text: 6 good (same day, one Google One account) |
+| What it holds | all 10,236 records | the whole Gita, eight Upanishads whole, a part of the rest |
+| Opens by itself, without `@` | it seemed to, in 4 tries | in 2 tries of 2 |
+| Phone | not tried | not tried |
+| New version | upload the new ZIP yourself | delete the old skill, create it again |
+
+The answers were read by an AI, not by a scholar. What we saw of Gemini's limits that day: 100 files passed and 150 did not; 4.15 MB passed and 4.76 MB did not.
+
+## Claude Code, Codex and Cursor
 
 One plugin folder, `plugins/who-am-i/`, serves all three. Each app has its own small manifest and its own start hook; the skills and the texts are shared.
 
