@@ -99,11 +99,11 @@ codex plugin marketplace add Dhana009/who-am-i
 codex plugin add who-am-i@who-am-i
 ```
 
-In Codex, start a new session after this, type `/hooks` and trust the plugin's start hook, so that the constitution loads by itself.
+In Codex, start a new session after this, type `/hooks` and trust the plugin's start hook, so that the constitution loads by itself. High thinking works better there than low.
 
 **Cursor:** in the Customize window choose **From GitHub Repository** and give `Dhana009/who-am-i`.
 
-We use it in Claude Code. In Codex the two commands above install it (tried on 29 December 2026, version 0.172.0), but we have not yet held a talk there. We have not tried it in Cursor. More is in [docs/other-apps.md](docs/other-apps.md).
+We use it in Claude Code. In Codex we have asked it one question, twice (29 December 2026): it opened the verse in the text, and in the second try the second reader checked the answer. That is a small try, not a full one. We have not tried it in Cursor. More is in [docs/other-apps.md](docs/other-apps.md).
 
 Then just talk to it: "I am afraid of tomorrow", or "What does the first verse of the Dakshinamurti Stotram mean?"
 
@@ -230,7 +230,7 @@ Codex లో ఇది అయ్యాక కొత్త session మొదల�
 
 **Cursor:** Customize లో **From GitHub Repository** ఎంచుకుని `Dhana009/who-am-i` ఇవ్వండి.
 
-మేము వాడుతున్నది Claude Code లో. Codex లో పైన ఉన్న రెండు commands తో ఇది install అయింది (29 డిసెంబర్ 2026), కానీ అక్కడ మాట్లాడి ఇంకా చూడలేదు. Cursor లో ఇంకా వాడి చూడలేదు.
+మేము వాడుతున్నది Claude Code లో. Codex లో ఒక్క ప్రశ్న రెండుసార్లు అడిగి చూశాం (29 డిసెంబర్ 2026). గ్రంథం తెరిచి చూసే జవాబు చెప్పింది. ఇది చిన్న పరీక్షే, పూర్తిగా ఇంకా చూడలేదు. Cursor లో ఇంకా వాడి చూడలేదు.
 
 తర్వాత మామూలుగా మాట్లాడండి: "రేపు ఇంటర్వ్యూ, భయంగా ఉంది" అనో, "శివుడు ఎవరు?" అనో.
 
