@@ -2,7 +2,7 @@
 
 ## How to read this file
 
-- One verse: `awk -v RS= '/^### 2\.47$/' gita-words.md`. With a search tool only: look for `^### 2.47$` and take the lines down to the next blank line.
+- One verse: `awk -v RS= '/^### 2\.47\n/' gita-words.md`. With a search tool only: look for `^### 2.47$` and take the lines down to the next blank line.
 - The verse as a whole, with its meaning, stands in `gita.md`. Both were checked together.
 
 ## Contents

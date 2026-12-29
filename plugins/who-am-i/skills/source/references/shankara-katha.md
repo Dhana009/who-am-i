@@ -4,7 +4,7 @@ The sense of his commentary, told in our Telugu, point by point. His own Sanskri
 
 ## How to read this file
 
-- Never read it whole. On one mantra: `awk -v RS= '/^### Katha 1\.1\.3\n/' shankara-katha.md`. Some are long: add `| head -c 9000`, or look for a word with `grep -o ".\{200\}word.\{200\}"`.
+- Never read it whole. On one mantra: `awk -v RS= '/^### Katha 1\.1\.3\n/' shankara-katha.md`. Some are long: add `| head -c 9000`, or look for a word with `| fold -w 900 | grep -a word`.
 - These are our words, not his. Say "ఆది శంకరాచార్యుల భాష్యం ప్రకారం" ("by Adi Shankaracharya's commentary"), with no quotation marks round them. For his exact words open the address.
 - Where he answers an opponent, the opponent's view is not his.
 - The mantra itself is in `upanishad-katha.md`.
