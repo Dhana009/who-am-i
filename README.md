@@ -1,10 +1,10 @@
-<p align="center"><img src="docs/pictures/hero.jpg" alt="A person stands before a large sun. Who am I? · నేనెవరు?" width="100%"></p>
+<p align="center"><a href="https://askwhoami.pages.dev/"><img src="docs/pictures/hero.jpg" alt="A person stands before a large sun. Who am I? · నేనెవరు?" width="100%"></a></p>
 
 <h1 align="center">Who Am I · నేనెవరు</h1>
 
 <p align="center"><b>Given only as devotion and service. Nothing here is bought or sold.</b><br><b>ఇది కేవలం భక్తితో, సేవగా ఇస్తున్నది. ఇక్కడ అమ్మకం లేదు, కొనడం లేదు.</b></p>
 
-<p align="center"><a href="#english">English</a> · <a href="#telugu">తెలుగు</a> · <a href="SOURCES.md">Sources · మూలాలు</a></p>
+<p align="center"><a href="https://askwhoami.pages.dev/"><b>Website · వెబ్‌సైట్</b></a> · <a href="#english">English</a> · <a href="#telugu">తెలుగు</a> · <a href="SOURCES.md">Sources · మూలాలు</a></p>
 
 <a id="english"></a>
 
