@@ -11,7 +11,7 @@ This is given as devotion and service. Use it, share it, build on it; do not sel
 
 **Where a source's terms differ from ours, the source's terms win for that record.** Records read at Wikisource and Wikipedia: CC BY-SA 4.0. Records read at GRETIL and upasanayoga.org: CC BY-NC-SA 4.0. The `Read at` line of a record names its page. Records were put in our own form and their meanings written by us; the source did not make or approve that.
 
-To give credit: "Who Am I · నేనెవరు, https://github.com/Dhana009/whoiam, CC BY-NC-SA 4.0", and the source named in the record.
+To give credit: "Who Am I · నేనెవరు, https://github.com/Dhana009/who-am-i, CC BY-NC-SA 4.0", and the source named in the record.
 
 ## MIT License (scripts only)
 

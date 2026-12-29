@@ -45,7 +45,7 @@ So that you do not have to begin again each time, the plugin keeps a small book 
 
 ## Sources
 
-There are 10,236 records. Each one says how its text was seen: 8,858 in the original, 1,127 in the captions of a teacher's discourse, 149 only in translation, and 102 whose own page could not be opened. 9,457 also name the page or the video where they were read. The other 779 say that the page is not recorded: the 701 verses of the Gita, and 78 more. The texts are not ours; the wording of the meanings is. Some texts were read at sites whose terms are for non-commercial use. All the sites and teachers, with links, are listed in the sources page at the top of the repository, https://github.com/Dhana009/whoiam.
+There are 10,236 records. Each one says how its text was seen: 8,858 in the original, 1,127 in the captions of a teacher's discourse, 149 only in translation, and 102 whose own page could not be opened. 9,457 also name the page or the video where they were read. The other 779 say that the page is not recorded: the 701 verses of the Gita, and 78 more. The texts are not ours; the wording of the meanings is. Some texts were read at sites whose terms are for non-commercial use. All the sites and teachers, with links, are listed in the sources page at the top of the repository, https://github.com/Dhana009/who-am-i.
 
 The ten principal Upanishads stand whole, 1,471 mantras. They follow the text of the Sringeri site, advaitasharada.sringeri.net, and each mantra names its page there. Where that page has a printing slip the right word was put in, and the record shows both. What Adi Shankaracharya says on each is told in our own words; his Sanskrit is on that page. One verse that the page leaves out (Brihadaranyaka 5.1.1) is from GRETIL, Göttingen.
 

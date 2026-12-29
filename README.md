@@ -88,20 +88,20 @@ All of it stands on one [constitution](plugins/who-am-i/CONSTITUTION.md), read b
 **Claude Code**
 
 ```text
-/plugin marketplace add Dhana009/whoiam
+/plugin marketplace add Dhana009/who-am-i
 /plugin install who-am-i@who-am-i
 ```
 
 **Codex**
 
 ```text
-codex plugin marketplace add Dhana009/whoiam
+codex plugin marketplace add Dhana009/who-am-i
 codex plugin add who-am-i@who-am-i
 ```
 
 In Codex, start a new session after this, type `/hooks` and trust the plugin's start hook, so that the constitution loads by itself.
 
-**Cursor:** in the Customize window choose **From GitHub Repository** and give `Dhana009/whoiam`.
+**Cursor:** in the Customize window choose **From GitHub Repository** and give `Dhana009/who-am-i`.
 
 We use it in Claude Code. In Codex the two commands above install it (tried on 29 December 2026, version 0.172.0), but we have not yet held a talk there. We have not tried it in Cursor. More is in [docs/other-apps.md](docs/other-apps.md).
 
@@ -215,20 +215,20 @@ If a text, a site or a discourse here is yours and you want it credited in anoth
 **Claude Code**
 
 ```text
-/plugin marketplace add Dhana009/whoiam
+/plugin marketplace add Dhana009/who-am-i
 /plugin install who-am-i@who-am-i
 ```
 
 **Codex**
 
 ```text
-codex plugin marketplace add Dhana009/whoiam
+codex plugin marketplace add Dhana009/who-am-i
 codex plugin add who-am-i@who-am-i
 ```
 
 Codex లో ఇది అయ్యాక కొత్త session మొదలుపెట్టి, `/hooks` అని టైప్ చేసి, ఈ ప్లగిన్ hook ని trust చేయండి. అప్పుడే constitution తనంతట తెరుచుకుంటుంది.
 
-**Cursor:** Customize లో **From GitHub Repository** ఎంచుకుని `Dhana009/whoiam` ఇవ్వండి.
+**Cursor:** Customize లో **From GitHub Repository** ఎంచుకుని `Dhana009/who-am-i` ఇవ్వండి.
 
 మేము వాడుతున్నది Claude Code లో. Codex లో పైన ఉన్న రెండు commands తో ఇది install అయింది (29 డిసెంబర్ 2026), కానీ అక్కడ మాట్లాడి ఇంకా చూడలేదు. Cursor లో ఇంకా వాడి చూడలేదు.
 
